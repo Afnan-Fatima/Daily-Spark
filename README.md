@@ -38,3 +38,14 @@
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome! Feel free to check the issues page if you want to contribute.
 
+<img width="720" height="1471" alt="Screenshot_20260421-134738_DailySpark" src="https://github.com/user-attachments/assets/137d3290-5b3d-4986-94de-42035d3042d8" />
+<img width="720" height="1471" alt="Screenshot_20260421-134730_DailySpark" src="https://github.com/user-attachments/assets/c6eba65e-a0fd-4cc7-a709-154e65ff3cd3" />
+<img width="720" height="1471" alt="Screenshot_20260421-134723_DailySpark" src="https://github.com/user-attachments/assets/f1b5d904-4b96-41ec-b5ab-7b3a5acbe2f0" />
+<img width="720" height="1471" alt="Screenshot_20260421-134718_DailySpark" src="https://github.com/user-attachments/assets/6991ca4d-9f90-42b5-bc40-16838a4b53b9" />
+<img width="720" height="1471" alt="Screenshot_20260421-134712_DailySpark" src="https://github.com/user-attachments/assets/cfb285e2-2394-4527-a88f-fe8017647903" />
+<img width="720" height="1471" alt="Screenshot_20260421-134847_DailySpark" src="https://github.com/user-attachments/assets/24db7826-59bd-4d7d-b76e-ca0e85c53768" />
+<img width="720" height="1471" alt="Screenshot_20260421-134835_DailySpark" src="https://github.com/user-attachments/assets/4d1fe106-a501-4d01-97d7-09fbbb2f6f54" />
+<img width="720" height="1471" alt="Screenshot_20260421-134825_DailySpark" src="https://github.com/user-attachments/assets/cee61fb6-42cd-4854-8efa-8ccbc374dbc0" />
+<img width="720" height="1471" alt="Screenshot_20260421-134815_DailySpark" src="https://github.com/user-attachments/assets/5e4a6c0e-11c8-4e0c-b7eb-c28df377df46" />
+<img width="720" height="1471" alt="Screenshot_20260421-134808_DailySpark" src="https://github.com/user-attachments/assets/8551bcf8-c512-4a49-b921-92757b91eb95" />
+<img width="720" height="1471" alt="Screenshot_20260421-134746_DailySpark" src="https://github.com/user-attachments/assets/0195d61c-49d3-418b-8fd4-decfdc37d9c7" />
